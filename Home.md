@@ -60,6 +60,7 @@
 * 企业CID：声网分配给每个企业(组织)的唯一标识。你可以注册账号并在[声网控制台](https://console.shengwang.cn/)的账号设置页面获取CID。
 * 激活码类型：激活码分为测试激活码和正式激活码。声网推荐你在集成测试阶段选用测试激活码，正式上线前改用正式激活码。
 * 启用激活码的项目ID(App ID)列表：App ID 为声网分配给每个项目的唯一标识，从属于 CID。
+
 激活码申请通过后，会在灵隼控制下的激活码管理的订单管理页面生成相应订单。点击生成即可生成相应激活码，文件中的一组Node ID、Node Secret为一组激活码，同设备唯一绑定。(**请妥善管理激活码申请信息与相应订单对应关系**)
 ![](https://github.com/AgoraIO-Community/ag-iot-callkit-device-demo/blob/main/images/5-1.png)
 ![](https://github.com/AgoraIO-Community/ag-iot-callkit-device-demo/blob/main/images/5-2.png)
