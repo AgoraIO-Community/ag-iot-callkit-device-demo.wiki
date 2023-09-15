@@ -68,7 +68,7 @@
 ## 运行示例程序
 
 * 参考设备端[README](https://github.com/AgoraIO-Community/ag-iot-callkit-device-demo/blob/main/README.md)集成并运行设备端。
-* 参考移动端([Android](https://github.com/AgoraIO-Community/ag-iot-callkit-device-demo/blob/main/README.md)/[IOS](https://github.com/AgoraIO-Community/ag-iot-callkit-device-demo/blob/main/README.md))README集成并运行移动端
+* 参考移动端([Android](https://github.com/AgoraIO-Community/ag-iot-android-app)/[IOS](https://github.com/AgoraIO-Community/ag-iot-ios-app/tree/main_2.0))README集成并运行移动端
 
 
 
